@@ -29,7 +29,7 @@
   p.line + p.line { margin-top: .15em; }
   dl { display: grid; grid-template-columns: auto 1fr; gap: .5em 1em; margin: .9em 0; line-height: 1.4; }
   dt { font-weight: 600; }
-  dd { margin: 0; }
+  dd { margin: 0; white-space: nowrap; }
   nav { height: 64px; padding: 0 clamp(20px, 4vw, 72px); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
   h1 { font-size: 18px; font-weight: 400; font-style: italic; }
   .days { display: flex; align-items: center; gap: 2px; }
@@ -45,7 +45,7 @@
     .pic { padding: 16px 20px 0; }
     .text { display: block; overflow: visible; padding: 20px 20px 0; font-size: 18px !important; }
     dl { display: block; }
-    dd { margin-bottom: .6em; }
+    dd { margin-bottom: .6em; white-space: normal; }
     h1 { display: none; }
     nav { justify-content: center; padding: 0 8px; }
     .days { width: 100%; max-width: 460px; gap: 0; }
@@ -181,7 +181,7 @@
     const t = slides[at].querySelector('.text');
     let s = Math.min(32, Math.max(20, innerWidth / 48));
     t.style.overflowY = "hidden";
-    do t.style.fontSize = s + 'px'; while (t.scrollHeight > t.clientHeight && (s -= .5) >= 14);
+    do t.style.fontSize = s + 'px'; while ((t.scrollHeight > t.clientHeight || t.scrollWidth > t.clientWidth) && (s -= .5) >= 14);
     t.style.overflowY = t.scrollHeight > t.clientHeight ? "auto" : "hidden";
   }
   function show(i) {
