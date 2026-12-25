@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 600" width="1040" height="1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3a3f"/><stop offset=".6" stop-color="#2c7f80"/><stop offset=".88" stop-color="#d3efe4"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="cane"><path d="M300 505V215A75 75 0 0 0 150 215V250" fill="none" stroke="#fff" stroke-width="56" stroke-linecap="round"/></mask>
+    <pattern id="stripes" width="92" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="92" height="92" fill="#fffdf8"/><rect y="6" width="92" height="30" fill="#c4161c"/>
+      <rect y="48" width="92" height="6" fill="#c4161c"/><rect y="61" width="92" height="6" fill="#c4161c"/><rect y="74" width="92" height="6" fill="#c4161c"/>
+    </pattern>
+  </defs>
+  <rect width="520" height="600" fill="url(#sky)"/>
+  <circle cx="225" cy="270" r="230" fill="url(#glow)"/>
+  <g fill="#fff"><circle cx="70" cy="90" r="4"/><circle cx="410" cy="70" r="5"/><circle cx="460" cy="210" r="3.5"/><circle cx="60" cy="330" r="4"/><circle cx="400" cy="340" r="4.5"/><circle cx="235" cy="60" r="3.5"/><circle cx="440" cy="440" r="3.5"/><circle cx="110" cy="450" r="4"/><circle cx="350" cy="150" r="3"/></g>
+  <rect width="520" height="600" fill="url(#stripes)" mask="url(#cane)"/>
+  <path d="M0 520Q260 478 520 520V600H0z" fill="#071d20"/>
+  <!-- small lamb at the foot of the cane -->
+  <g fill="#071d20"><ellipse cx="398" cy="468" rx="40" ry="26"/><circle cx="372" cy="452" r="14"/><circle cx="396" cy="446" r="16"/><circle cx="420" cy="452" r="14"/><path d="M362 452Q344 432 334 446Q328 458 344 466Q358 470 366 464z"/><path d="M356 440l12-10 4 12z"/><path d="M372 484h8v28h-8zM386 486h8v28h-8zM408 486h8v28h-8zM422 482h8v28h-8z"/></g>
+</svg>
