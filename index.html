@@ -21,7 +21,7 @@
   .pic img { width: 100%; height: 100%; object-fit: contain; }
   .two { gap: 16px; }
   .two img { flex: 1 1 0; width: 0; min-width: 0; height: auto; max-height: 100%; aspect-ratio: 330 / 452; object-fit: cover; object-position: top; }
-  .text { min-width: 0; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; font-size: 26px; }
+  .text { min-width: 0; min-height: 0; overflow-x: hidden; overflow-y: auto; display: flex; flex-direction: column; font-size: 26px; }
   .inner { margin: auto 0; max-width: 34em; padding-right: 6px; }
   h2 { font-size: 1.8em; font-weight: 600; line-height: 1.1; margin-bottom: .5em; }
   p { line-height: 1.5; text-wrap: pretty; }
@@ -181,7 +181,7 @@
     const t = slides[at].querySelector('.text');
     let s = Math.min(32, Math.max(20, innerWidth / 48));
     t.style.overflowY = "hidden";
-    do t.style.fontSize = s + 'px'; while ((t.scrollHeight > t.clientHeight || t.scrollWidth > t.clientWidth) && (s -= .5) >= 14);
+    do t.style.fontSize = s + 'px'; while ((t.scrollHeight > t.clientHeight || t.scrollWidth >= t.clientWidth + 1 || [...t.querySelectorAll("dd")].some(d => d.scrollWidth > d.clientWidth)) && (s -= .5) >= 14);
     t.style.overflowY = t.scrollHeight > t.clientHeight ? "auto" : "hidden";
   }
   function show(i) {
