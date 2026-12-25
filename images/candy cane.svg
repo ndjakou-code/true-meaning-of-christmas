@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="23 0 404 600" width="808" height="1200">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16280a"/><stop offset=".6" stop-color="#55782b"/><stop offset=".88" stop-color="#e6edcf"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <mask id="cane"><path d="M300 505V215A75 75 0 0 0 150 215V250" fill="none" stroke="#fff" stroke-width="56" stroke-linecap="round"/></mask>
+    <pattern id="stripes" width="92" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="92" height="92" fill="#fffdf8"/><rect y="6" width="92" height="30" fill="#c4161c"/>
+      <rect y="48" width="92" height="6" fill="#c4161c"/><rect y="61" width="92" height="6" fill="#c4161c"/><rect y="74" width="92" height="6" fill="#c4161c"/>
+    </pattern>
+  </defs>
+  <rect width="520" height="600" fill="url(#sky)"/>
+  <circle cx="225" cy="270" r="230" fill="url(#glow)"/>
+  <g fill="#fff"><circle cx="70" cy="90" r="4"/><circle cx="410" cy="70" r="5"/><circle cx="460" cy="210" r="3.5"/><circle cx="60" cy="330" r="4"/><circle cx="400" cy="340" r="4.5"/><circle cx="235" cy="60" r="3.5"/><circle cx="440" cy="440" r="3.5"/><circle cx="110" cy="450" r="4"/><circle cx="350" cy="150" r="3"/></g>
+  <rect width="520" height="600" fill="url(#stripes)" mask="url(#cane)"/>
+  <path d="M0 520Q260 478 520 520V600H0z" fill="#101d07"/>
+</svg>
