@@ -27,6 +27,11 @@
   p { line-height: 1.5; text-wrap: pretty; }
   p + p { margin-top: .75em; }
   p.line + p.line { margin-top: .15em; }
+  .solo { grid-template-columns: 1fr; }
+  .solo .inner { margin: auto; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: .4em 1.2em; margin: .9em 0; line-height: 1.4; }
+  dt { font-weight: 600; }
+  dd { margin: 0; }
   nav { height: 64px; padding: 0 clamp(20px, 4vw, 72px); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
   h1 { font-size: 18px; font-weight: 400; font-style: italic; }
   .days { display: flex; align-items: center; gap: 2px; }
@@ -41,6 +46,8 @@
     .pic img { height: auto; max-height: 56vh; display: block; }
     .pic { padding: 16px 20px 0; }
     .text { display: block; overflow: visible; padding: 20px 20px 0; font-size: 18px !important; }
+    dl { display: block; }
+    dd { margin-bottom: .6em; }
     h1 { display: none; }
     nav { justify-content: center; padding: 0 8px; }
     .days { width: 100%; max-width: 460px; gap: 0; }
@@ -137,6 +144,22 @@
     <p class="line">And He is coming again, so be ready.</p>
     <p>“Even my red coat is for the blood He shed. And He wants nothing from us that we could buy, only that we love one another. Teach the children that.”</p>
     <p>He picked up his bag to go, and this time the tears were mine. I thought back over every Christmas I had known, and He had been there in all of them. He <em>is</em> Christmas.</p>
+  </div></div>
+</section>
+
+<section class="slide solo" data-bg="#7a1a22" data-ink="#fff">
+  <div class="text"><div class="inner"><h2>Now It’s Our Turn</h2>
+    <p>Choose one to do this week.</p>
+    <dl>
+      <dt>The tree</dt><dd>Say a prayer, even a short one.</dd>
+      <dt>The star</dt><dd>Keep a promise you’ve made.</dd>
+      <dt>The gifts</dt><dd>Give something money can’t buy.</dd>
+      <dt>The bell</dt><dd>Call someone who may be lonely.</dd>
+      <dt>The candy cane</dt><dd>Help someone who is struggling.</dd>
+      <dt>The candle</dt><dd>Do a good turn without being asked.</dd>
+      <dt>The wreath</dt><dd>Forgive someone, and mean it.</dd>
+    </dl>
+    <p>Which one is yours?</p>
   </div></div>
 </section>
 
