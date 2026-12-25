@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The True Meaning of Christmas</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; }
+  body { background: var(--bg, #5b3731); color: var(--ink, #fff); transition: background-color .7s, color .7s;
+         font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; overflow: hidden; }
+  main { height: calc(100% - 64px); position: relative; }
+  .slide { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 72px);
+           padding: clamp(20px, 4vh, 48px) clamp(20px, 4vw, 72px) 12px; opacity: 0; visibility: hidden;
+           transition: opacity .7s, visibility .7s; }
+  .slide.on { opacity: 1; visibility: visible; }
+  .pic { min-width: 0; min-height: 0; display: flex; align-items: center; justify-content: center; }
+  .pic img { width: 100%; height: 100%; object-fit: contain; }
+  .text { min-width: 0; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; font-size: 26px; }
+  .inner { margin: auto 0; max-width: 34em; padding-right: 6px; }
+  h2 { font-size: 2em; font-weight: 400; line-height: 1.1; margin-bottom: .5em; }
+  p { line-height: 1.5; text-wrap: pretty; }
+  p + p { margin-top: .75em; }
+  p.line + p.line { margin-top: .15em; }
+  nav { height: 64px; padding: 0 clamp(20px, 4vw, 72px); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  h1 { font-size: 18px; font-weight: 400; font-style: italic; }
+  .days { display: flex; align-items: center; gap: 2px; }
+  button { font: inherit; font-size: 17px; color: inherit; background: none; border: 0; min-width: 36px; height: 40px; cursor: pointer;
+           border-bottom: 2px solid transparent; }
+  button:hover { border-color: currentColor; }
+  button[aria-current=true] { border-color: currentColor; font-weight: 700; }
+  button:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+  button:disabled { opacity: .35; cursor: default; border-color: transparent; }
+  @media (max-width: 760px) {
+    .slide { display: block; overflow-y: auto; padding: 0 0 24px; }
+    .pic img { height: auto; max-height: 56vh; display: block; }
+    .pic { padding: 16px 20px 0; }
+    .text { display: block; overflow: visible; padding: 20px 20px 0; font-size: 18px !important; }
+    h1 { display: none; }
+    nav { justify-content: center; padding: 0 8px; }
+    button { min-width: 34px; }
+  }
+  @media (prefers-reduced-motion: reduce) { body, .slide { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+
+<section class="slide" data-bg="#5b3731" data-ink="#fff">
+  <div class="pic"><img src="images/day 1.jpg" alt="Santa kneeling beside the baby Jesus in the manger"></div>
+  <div class="text"><div class="inner"><h2>Day 1</h2>
+    <p>Late one Christmas Eve I sank into my easy chair. Admiring the tree with it’s decorations, I couldn’t help but feel that something was missing… The kids were in bed the gifts were all wrapped: the milk and cookies were in their place for Santa. It wasn’t long before the tiny twinkling tree lights lulled me into a deep sleep.</p>
+    <p>I don’t know how long I slept, but all of a sudden I opened my eyes and there stood Santa Claus himself next to my Christmas Tree.</p>
+    <p>He was dressed all in fur from his head to his foot just as the poem described him. But he was not the “jolly old elf” of Christmas legend. The man who stood before me looked sad and disappointed with tears in his eyes.</p>
+    <p>I had to ask, “Santa, what’s wrong? Why are you crying?” “It’s the children” Santa replied sadly. “but the children love you.” I said. “Oh I know they love me and the gifts I bring them,” Santa said. “But the children of today seem to have somehow missed out on the true spirit of Christmas. It’s not their fault. It just that the adults, many of them not having been taught themselves, have forgotten to teach the children.” “Teach them what?” I asked.</p>
+    <p>Santa’s kind old face became soft and gentle. His eyes began to shine with something more than tears. He spoke softly. “Teach the children the true meaning of Christmas. Teach them that the parts of Christmas we can see, hear, and touch are much more than meets the eye. Teach them the symbolism behind the customs and traditions of Christmas we now observe. Teach them what it is that they truly represent.”</p>
+  </div></div>
+</section>
+
+<section class="slide" data-bg="#5a2401" data-ink="#fff">
+  <div class="pic"><img src="images/day 2.jpg" alt="A tiny wooden manger hanging on a Christmas tree"></div>
+  <div class="text"><div class="inner"><h2>Day 2</h2>
+    <p>Santa reached into his bag and pulled out a tiny Christmas tree and set it on the fireplace mantle. “Teach them about the Christmas tree. Green is the second color of Christmas. The stately evergreen with its unchanging color represents the hope of eternal life in Jesus. Its needles point heaven ward as a reminder that man’s thoughts should turn heaven ward as well.”</p>
+  </div></div>
+</section>
+
+<section class="slide" data-bg="#3e5a91" data-ink="#fff">
+  <div class="pic"><img src="images/day 3.jpg" alt="Three wise men on camels following a bright star"></div>
+  <div class="text"><div class="inner"><h2>Day 3</h2>
+    <p>Santa reached into his bag again and pulled out a shiny star and placed it at the top of the small tree. “The star was the heavenly sign of promise. God promised a Savior for the world and the star was the sign of the fulfillment of that promise on the night that Jesus Christ was born. Teach the children that God always fulfills His promises and that the wise will still seek Him.”</p>
+  </div></div>
+</section>
+
+<section class="slide" data-bg="#d2d1c3" data-ink="#231c18">
+  <div class="pic"><img src="images/day 4.jpg" alt="Red baubles in a white bowl, lettered with names of Christ"></div>
+  <div class="text"><div class="inner"><h2>Day 4</h2>
+    <p>“Red,” said Santa “is the first color of Christmas.” He pulled forth a red ornament for the tiny tree. “Red is deep, intense, vivid. It is the color of the life giving blood that flows through our veins. It is the symbol of God’s greatest gift. Teach the children that Christ gave His life and shed his blood for them that they might have eternal life. When they see the color red it should remind them of that most wonderful gift.”</p>
+  </div></div>
+</section>
+
+<section class="slide" data-bg="#a7a58d" data-ink="#1c1a12">
+  <div class="pic"><img src="images/day 5.jpg" alt="Jesus carrying a lamb on His shoulders"></div>
+  <div class="text"><div class="inner"><h2>Day 5</h2>
+    <p>Santa found a bell in his pack and placed it on the tree. “Just as lost sheep are guided to safety by the sound of the bell, it continues to ring today for all to be guided to the fold. Teach the children to follow the true Shepherd who gave His life for the sheep.” Again, Santa reached into his bag and this time he brought forth a tiny red and white striped candy cane. As he hung it on the tree, he spoke softly, “The candy cane is a stick of hard red and white candy. White to symbolize the virgin birth and sinless nature of Jesus. The shape J to represent the precious name of Jesus who came to earth as our Savior. It also represents the crook of the Good Shepherd, which He uses to reach down into the ditches of the world to lift out the fallen lambs that, like sheep, have gone astray. The original candy cane had three small red stripes which are the stripes of the scourging Jesus received by which we are healed and a large red stripe that represents the shedding of blood of Jesus so that we can have eternal life.</p>
+    <p>Teach these things to the children”</p>
+  </div></div>
+</section>
+
+<section class="slide" data-bg="#63555a" data-ink="#fff">
+  <div class="pic"><img src="images/day 6.jpg" alt="Jesus holding a small lit lamp at dusk"></div>
+  <div class="text"><div class="inner"><h2>Day 6</h2>
+    <p>Santa placed a candle on the mantle and lit it. The soft glow from its one tiny flame brightened the room. “The glow of the candle represents how man can show his thanks for the gift of God’s Son that Christmas Eve long ago. Teach the children to follow in Christ’s footsteps. . . to go about doing good. Teach them to let their lights shine before men that all may see it and glorify God. This is what is symbolized when the twinkling lights shine on the tree like hundreds of bright, shining candles, each of them representing one of God’s precious children, their light shining for all to see.</p>
+  </div></div>
+</section>
+
+<section class="slide" data-bg="#140807" data-ink="#fff">
+  <div class="pic"><img src="images/day 7.jpg" alt="An evergreen wreath with red berries"></div>
+  <div class="text"><div class="inner"><h2>Day 7</h2>
+    <p>Santa brought out a wreath made of fresh fragrant greenery. “The symbolism of the Advent wreath is beautiful. The wreath is made of various evergreens, signifying continuous life: The laurel signifies victory over persecution, the cedar, strength and healing, the prickly leaves of the holly remind us of the crown of thorns, the holly berries, the blood of Christ spilt for us. The circle of the wreath, which has no beginning or end, symbolizes the eternity of God, the immortality of the soul, the everlasting life found in Christ and the eternal nature of Christ’s love. These are the things you must teach the children.”</p>
+  </div></div>
+</section>
+
+<section class="slide" data-bg="#4b6a4c" data-ink="#fff">
+  <div class="pic"><img src="images/day 8.jpg" alt="Santa cradling the baby Jesus, with a lamb beside him"></div>
+  <div class="text"><div class="inner"><h2>Day 8</h2>
+    <p>“But where does that leave you Santa?” I asked. The tears gone now from his eyes, a smile broke over Santa’s face. “Why, bless you, my dear,” he laughed. “I, too am only a symbol. In all these things, I represent Him:</p>
+    <p class="line">JESUS sees you when you’re sleeping. He knows when you’re awake. He knows if you’ve been bad or good (So be good for goodness sake 😉)</p>
+    <p class="line">He has a beard and a kind face.</p>
+    <p class="line">He spent his life giving to others.</p>
+    <p class="line">He loves little children.</p>
+    <p class="line">He gives us a wonderful, special warm feeling.</p>
+    <p class="line">He has special, amazing powers.</p>
+    <p class="line">He encourages us to be good so we will be ready when He comes.</p>
+    <p class="line">He gives the very best gifts.</p>
+    <p class="line">After all the gifts He gives us, he doesn’t need anything we could buy in return; He just wants us to give our love to others.”</p>
+    <p>Santa concluded: “I even wear red clothes symbolic of His atoning blood. Teach these things to the children”</p>
+    <p>Santa gathered his things to leave and this time, tears came to my eyes, as I pondered the love I have felt through the years of Christmases past and saw Him there through it all and I realised, that He IS Christmas.</p>
+  </div></div>
+</section>
+
+</main>
+<nav aria-label="Slides">
+  <h1>The True Meaning of Christmas</h1>
+  <div class="days"></div>
+</nav>
+<script>
+  const slides = [...document.querySelectorAll('.slide')], bar = document.querySelector('.days');
+  let at = 0;
+  const make = (label, name, go) => { const b = document.createElement('button'); b.textContent = label;
+    b.setAttribute('aria-label', name); b.onclick = go; bar.append(b); return b; };
+  const prev = make('←', 'Previous day', () => show(at - 1));
+  const nums = slides.map((_, i) => make(i + 1, 'Day ' + (i + 1), () => show(i)));
+  const next = make('→', 'Next day', () => show(at + 1));
+
+  // largest text size that fits the slide without scrolling
+  function fit() {
+    const t = slides[at].querySelector('.text');
+    let s = Math.min(32, Math.max(20, innerWidth / 48));
+    t.style.overflowY = "hidden";
+    do t.style.fontSize = s + 'px'; while (t.scrollHeight > t.clientHeight && (s -= .5) >= 14);
+    t.style.overflowY = t.scrollHeight > t.clientHeight ? "auto" : "hidden";
+  }
+  function show(i) {
+    if (i < 0 || i >= slides.length) return;
+    at = i;
+    slides.forEach((s, n) => s.classList.toggle('on', n === i));
+    nums.forEach((b, n) => b.setAttribute('aria-current', n === i));
+    prev.disabled = i === 0; next.disabled = i === slides.length - 1;
+    document.body.style.setProperty('--bg', slides[i].dataset.bg);
+    document.body.style.setProperty('--ink', slides[i].dataset.ink);
+    fit();
+    try { history.replaceState(null, '', '#day' + (i + 1)); } catch (e) {}
+  }
+  addEventListener('resize', fit);
+  addEventListener('keydown', e => {
+    if (['ArrowRight', 'PageDown'].includes(e.key)) show(at + 1);
+    if (['ArrowLeft', 'PageUp'].includes(e.key)) show(at - 1);
+  });
+  let x0, y0;
+  addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  addEventListener('touchend', e => { const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > 2 * Math.abs(dy)) show(at + (dx < 0 ? 1 : -1)); });
+  show(Math.max(0, (+location.hash.slice(4) || 1) - 1));
+</script>
+</body>
+</html>
